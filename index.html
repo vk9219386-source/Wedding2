@@ -1,0 +1,1868 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="black">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Wedding Studio | Wedding Photography &amp; Cinematography</title>
+<meta name="description" content="Royal Wedding Studio offers wedding photography, cinematic videography, drone coverage, wedding films, premium albums and wedding services.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1756190564669-215843660e93?auto=format&fit=crop&w=1200&q=72">
+<meta property="og:title" content="Royal Wedding Studio | Wedding Photography &amp; Cinematography">
+<meta property="og:description" content="Capturing Love. Preserving Memories. Luxury Indian wedding photography and cinematic wedding films.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23b8902f'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%230b0b0c' font-family='Georgia,serif' font-weight='700'%3ER%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Royal Wedding Studio","description":"Wedding photography, cinematic videography, drone coverage, wedding films and premium albums.","founder":{"@type":"Person","name":"Ankit Kumar"},"telephone":["+919709088302","+916201896290"],"address":{"@type":"PostalAddress","addressLocality":"Sadpur Purb, Begusarai","addressRegion":"Bihar","addressCountry":"IN"},"sameAs":["https://www.instagram.com/royal_wedding_studio79/"],"image":"https://images.unsplash.com/photo-1756190564669-215843660e93?auto=format&fit=crop&w=1200&q=72","priceRange":"INR 18000 - 22000"}</script>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   ROYAL WEDDING STUDIO — Luxury Design System
+   Four-theme engine driven by CSS custom properties
+   ============================================================ */
+
+/* ---------- THEME TOKENS ---------- */
+:root{
+  --font-serif:'Cormorant Garamond',Georgia,serif;
+  --font-sans:'Jost',system-ui,sans-serif;
+  --gold:#c9a24b;
+  --gold-soft:rgba(201,162,75,.35);
+  --ease:cubic-bezier(.22,.61,.21,1);
+  --nav-h:72px;
+}
+
+/* THEME 1 — ROYAL RED */
+[data-theme="red"]{
+  --bg:#160709; --bg-2:#1f0a0d; --bg-3:#260d11;
+  --text:#f3e9dd; --muted:#c9b3a4; --faint:rgba(243,233,221,.55);
+  --accent:#d4a94e; --accent-ink:#160709;
+  --line:rgba(212,169,78,.25); --line-soft:rgba(243,233,221,.12);
+  --card:#1f0a0d; --nav-bg:rgba(22,7,9,.82);
+  --btn-ghost-border:rgba(243,233,221,.4); --btn-ghost-text:#f3e9dd;
+  --overlay:linear-gradient(180deg,rgba(22,7,9,.55),rgba(22,7,9,.35) 45%,rgba(22,7,9,.8));
+  --shadow:0 30px 60px -20px rgba(0,0,0,.55);
+  color-scheme:dark;
+}
+/* THEME 2 — PURE WHITE (default) */
+:root,[data-theme="white"]{
+  --bg:#fbf9f5; --bg-2:#f4f0e8; --bg-3:#ece6da;
+  --text:#221c15; --muted:#6f6455; --faint:rgba(34,28,21,.5);
+  --accent:#a8842c; --accent-ink:#fbf9f5;
+  --line:rgba(168,132,44,.35); --line-soft:rgba(34,28,21,.12);
+  --card:#ffffff; --nav-bg:rgba(251,249,245,.85);
+  --btn-ghost-border:rgba(34,28,21,.35); --btn-ghost-text:#221c15;
+  --overlay:linear-gradient(180deg,rgba(20,12,6,.5),rgba(20,12,6,.28) 45%,rgba(20,12,6,.78));
+  --shadow:0 30px 60px -25px rgba(60,45,20,.25);
+  color-scheme:light;
+}
+/* THEME 3 — ROYAL BLACK */
+[data-theme="black"]{
+  --bg:#0b0b0c; --bg-2:#121214; --bg-3:#18181b;
+  --text:#f2eee6; --muted:#b7b0a4; --faint:rgba(242,238,230,.5);
+  --accent:#d4af37; --accent-ink:#0b0b0c;
+  --line:rgba(212,175,55,.28); --line-soft:rgba(242,238,230,.12);
+  --card:#131315; --nav-bg:rgba(11,11,12,.82);
+  --btn-ghost-border:rgba(242,238,230,.4); --btn-ghost-text:#f2eee6;
+  --overlay:linear-gradient(180deg,rgba(8,8,9,.6),rgba(8,8,9,.32) 45%,rgba(8,8,9,.85));
+  --shadow:0 30px 60px -20px rgba(0,0,0,.6);
+  color-scheme:dark;
+}
+/* THEME 4 — LUXURY YELLOW */
+[data-theme="yellow"]{
+  --bg:#f6e7b8; --bg-2:#f1dc9a; --bg-3:#e9cf7f;
+  --text:#33260a; --muted:#6d5a26; --faint:rgba(51,38,10,.55);
+  --accent:#8a6410; --accent-ink:#f9efc9;
+  --line:rgba(138,100,16,.4); --line-soft:rgba(51,38,10,.15);
+  --card:#fbf1cf; --nav-bg:rgba(246,231,184,.85);
+  --btn-ghost-border:rgba(51,38,10,.4); --btn-ghost-text:#33260a;
+  --overlay:linear-gradient(180deg,rgba(40,26,4,.55),rgba(40,26,4,.3) 45%,rgba(40,26,4,.8));
+  --shadow:0 30px 60px -25px rgba(90,65,10,.35);
+  color-scheme:light;
+}
+
+/* ---------- BASE ---------- */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--font-sans);
+  font-weight:300;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+  letter-spacing:.01em;
+  transition:background .5s var(--ease),color .5s var(--ease);
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:var(--accent-ink)}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--accent-ink);padding:.5rem 1rem;z-index:200}
+.skip-link:focus{left:1rem;top:1rem}
+
+.container{width:min(1200px,92%);margin-inline:auto}
+.section{padding:clamp(4.5rem,9vw,8rem) 0;position:relative}
+
+/* ---------- TYPOGRAPHY ---------- */
+.display,.display-sm{
+  font-family:var(--font-serif);
+  font-weight:500;
+  line-height:1.06;
+  letter-spacing:.005em;
+}
+.display{font-size:clamp(2.1rem,5.2vw,4.2rem)}
+.display-sm{font-size:clamp(1.6rem,3vw,2.3rem)}
+.display em{font-style:italic;font-weight:400;color:var(--accent)}
+.center{text-align:center}
+.eyebrow{
+  font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:1.1rem;font-weight:500;
+}
+.eyebrow.light{color:var(--accent)}
+.eyebrow::before{content:"";display:inline-block;width:2.2rem;height:1px;background:var(--accent);vertical-align:middle;margin-right:.8rem}
+.eyebrow.center::after{content:"";display:inline-block;width:2.2rem;height:1px;background:var(--accent);vertical-align:middle;margin-left:.8rem}
+.lead{font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--muted);max-width:56ch}
+.section-sub{color:var(--muted);max-width:52ch;margin:.6rem auto 0;font-size:.98rem}
+.fineprint{font-size:.78rem;color:var(--faint);margin-top:1.2rem}
+.fineprint a{color:var(--accent);border-bottom:1px solid var(--line)}
+.text-link{
+  display:inline-block;margin-top:1.6rem;color:var(--accent);
+  letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;font-weight:500;
+  border-bottom:1px solid var(--line);padding-bottom:.35rem;transition:border-color .3s;
+}
+.text-link:hover{border-color:var(--accent)}
+
+/* ---------- BUTTONS ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  font-family:var(--font-sans);font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  font-size:.74rem;padding:.95rem 1.9rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .35s var(--ease),background .35s,color .35s,border-color .35s,box-shadow .35s;
+  text-align:center;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-sm{padding:.62rem 1.15rem;font-size:.68rem}
+.btn-block{width:100%}
+.btn-gold{background:var(--accent);color:var(--accent-ink)}
+.btn-gold:hover{box-shadow:0 14px 30px -12px var(--gold-soft),0 0 0 1px var(--accent)}
+.btn-outline{background:transparent;color:var(--text);border-color:var(--line)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-ghost-dark{background:transparent;color:var(--text);border-color:var(--btn-ghost-border)}
+.btn-ghost-dark:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- NAVBAR ---------- */
+.nav{
+  position:fixed;inset:0 0 auto 0;z-index:90;
+  transition:background .45s var(--ease),box-shadow .45s,border-color .45s;
+  border-bottom:1px solid transparent;
+}
+.nav.scrolled{background:var(--nav-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line-soft);box-shadow:0 10px 40px -20px rgba(0,0,0,.35)}
+.nav-inner{
+  width:min(1280px,94%);margin-inline:auto;height:var(--nav-h);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.brand{display:flex;align-items:center;gap:.7rem;min-width:0}
+.brand-mark{
+  width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;
+  font-family:var(--font-serif);font-size:1.35rem;font-weight:600;color:var(--accent-ink);
+  background:var(--accent);transition:background .5s;
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.brand-name{font-family:var(--font-serif);font-size:1.06rem;font-weight:600;letter-spacing:.08em;white-space:nowrap}
+.brand-tag{font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.nav-links{display:flex;gap:1.9rem}
+.nav-link{
+  position:relative;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:400;
+  padding:.3rem 0;color:var(--text);transition:color .3s;
+}
+.nav-link::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:100%;height:1px;
+  background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease);
+}
+.nav-link:hover::after,.nav-link.is-active::after{transform:scaleX(1);transform-origin:left}
+.nav-link.is-active{color:var(--accent)}
+.nav-actions{display:flex;align-items:center;gap:.8rem}
+
+/* theme dots */
+.theme-select{display:flex;gap:.45rem;align-items:center;padding:.35rem .6rem;border:1px solid var(--line-soft);border-radius:999px}
+.theme-dot{
+  width:15px;height:15px;border-radius:50%;border:1px solid var(--line-soft);
+  background:var(--dot);cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s;padding:0;
+}
+.theme-dot:hover{transform:scale(1.2)}
+.theme-dot.is-active{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--accent)}
+
+/* burger */
+.burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;background:none;border:1px solid var(--line-soft);cursor:pointer;padding:0 10px}
+.burger span{display:block;height:1.5px;background:var(--text);transition:transform .35s var(--ease),opacity .3s}
+.burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+/* ---------- MOBILE MENU ---------- */
+.mmenu{
+  position:fixed;inset:0;z-index:100;background:var(--bg);
+  display:flex;flex-direction:column;padding:1.1rem 6% 2rem;
+  transform:translateY(-102%);transition:transform .55s var(--ease);
+  visibility:hidden;
+}
+.mmenu.open{transform:translateY(0);visibility:visible}
+.mmenu-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:1rem;border-bottom:1px solid var(--line-soft)}
+.mmenu-close{background:none;border:none;font-size:2.2rem;line-height:1;color:var(--text);cursor:pointer;padding:0 .2rem}
+.mmenu-links{display:flex;flex-direction:column;margin-top:2rem;flex:1}
+.mmenu-link{
+  font-family:var(--font-serif);font-size:clamp(1.9rem,7vw,2.6rem);font-weight:500;
+  padding:.55rem 0;border-bottom:1px solid var(--line-soft);
+  display:flex;align-items:baseline;gap:1rem;
+  transform:translateY(16px);opacity:0;transition:transform .5s var(--ease),opacity .5s,color .3s;
+}
+.mmenu.open .mmenu-link{transform:translateY(0);opacity:1}
+.mmenu-link:hover{color:var(--accent)}
+.mmenu-link.is-active{color:var(--accent)}
+.mmenu-link em{font-family:var(--font-sans);font-style:normal;font-size:.7rem;letter-spacing:.25em;color:var(--accent)}
+.mmenu-foot{border-top:1px solid var(--line-soft);padding-top:1.2rem;display:flex;flex-direction:column;gap:.9rem}
+.mmenu-label{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--faint)}
+.theme-select--menu{align-self:flex-start}
+body.menu-open,body.lb-open{overflow:hidden}
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;overflow:hidden;text-align:center;color:#fff}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 30%;animation:heroZoom 18s var(--ease) forwards}
+@keyframes heroZoom{from{transform:scale(1.12)}to{transform:scale(1.02)}}
+.hero-overlay{position:absolute;inset:0;background:var(--overlay)}
+.hero-grain{position:absolute;inset:0;opacity:.5;pointer-events:none;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");}
+.hero-content{position:relative;z-index:2;padding:calc(var(--nav-h) + 2rem) 6% 4rem;max-width:900px}
+.hero-eyebrow{font-size:.72rem;letter-spacing:.42em;text-transform:uppercase;color:var(--accent);margin-bottom:1.4rem;font-weight:500}
+.hero-eyebrow::before,.hero-eyebrow::after{content:"";display:inline-block;width:2.4rem;height:1px;background:var(--accent);vertical-align:middle;margin:0 .9rem}
+.hero-title{font-family:var(--font-serif);font-weight:500;font-size:clamp(2.6rem,9vw,5.6rem);line-height:1.02;text-shadow:0 4px 40px rgba(0,0,0,.45)}
+.hero-title span{display:block}
+.hero-quote{font-family:var(--font-serif);font-style:italic;font-size:clamp(1.05rem,2.6vw,1.5rem);margin-top:1.3rem;color:rgba(255,255,255,.9)}
+.hero-lines{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-top:1.3rem;line-height:2}
+.hero-cta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2.2rem}
+.hero-scroll{
+  position:absolute;bottom:1.8rem;left:50%;transform:translateX(-50%);z-index:2;
+  display:flex;flex-direction:column;align-items:center;gap:.5rem;
+  font-size:.62rem;letter-spacing:.4em;text-transform:uppercase;color:rgba(255,255,255,.7);
+}
+.hero-scroll-line{width:1px;height:44px;background:rgba(255,255,255,.35);overflow:hidden;position:relative}
+.hero-scroll-line::after{content:"";position:absolute;left:0;top:-50%;width:100%;height:50%;background:var(--accent);animation:scrollHint 2.2s var(--ease) infinite}
+@keyframes scrollHint{to{top:110%}}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.22s}.d3{transition-delay:.32s}.d4{transition-delay:.42s}.d5{transition-delay:.52s}
+
+/* ---------- INTRO ---------- */
+.intro{background:var(--bg-2)}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.intro-media{position:relative}
+.intro-media img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.intro-caption{
+  position:absolute;bottom:-1rem;left:-1rem;background:var(--accent);color:var(--accent-ink);
+  font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;padding:.7rem 1.2rem;
+}
+
+/* ---------- ABOUT ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,5rem);margin-top:3rem;align-items:center}
+.about-media{position:relative}
+.about-main{width:100%;aspect-ratio:3/4;object-fit:cover}
+.about-support{position:absolute;right:-8%;bottom:-10%;width:46%;aspect-ratio:1;object-fit:cover;border:6px solid var(--bg);box-shadow:var(--shadow)}
+.about-caption{position:absolute;top:1rem;left:-.6rem;writing-mode:vertical-rl;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--faint)}
+.about-copy p+p{margin-top:1.1rem;color:var(--muted)}
+.about-copy .lead{color:var(--text)}
+.about-copy em{color:var(--accent)}
+.about-copy .btn{margin-top:1.8rem}
+
+/* ---------- SERVICES ---------- */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:3rem}
+.service-card{background:var(--card);border:1px solid var(--line-soft);overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s,border-color .5s;display:flex;flex-direction:column}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--line)}
+.service-media{overflow:hidden;aspect-ratio:4/3}
+.service-media img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.service-card:hover .service-media img{transform:scale(1.06)}
+.service-body{padding:1.4rem 1.5rem 1.6rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.service-index{font-size:.66rem;letter-spacing:.3em;color:var(--accent)}
+.service-body h3{font-family:var(--font-serif);font-size:1.45rem;font-weight:600}
+.service-cta{margin-top:auto;padding-top:.8rem;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);border-top:1px solid var(--line-soft);transition:letter-spacing .3s}
+.service-card:hover .service-cta{letter-spacing:.3em}
+
+/* ---------- PACKAGES ---------- */
+.packages{background:var(--bg-2)}
+.pkg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,4vw,3rem);margin-top:3rem;max-width:980px;margin-inline:auto}
+.pkg{
+  position:relative;background:var(--card);border:1px solid var(--line-soft);
+  padding:clamp(2rem,4vw,3.2rem);display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s,border-color .5s;
+}
+.pkg:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.pkg--royal{border-color:var(--accent);background:linear-gradient(160deg,var(--card),var(--bg-3))}
+.pkg-ribbon{
+  position:absolute;top:-1px;right:2rem;background:var(--accent);color:var(--accent-ink);
+  font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;padding:.55rem 1.1rem;font-weight:500;
+}
+.pkg-ribbon--alt{background:transparent;color:var(--accent);border:1px solid var(--line);border-top:none}
+.pkg-kicker{font-size:.66rem;letter-spacing:.32em;text-transform:uppercase;color:var(--faint);margin-bottom:.6rem}
+.pkg-name{font-family:var(--font-serif);font-size:clamp(1.7rem,3vw,2.3rem);font-weight:600}
+.pkg-price{font-family:var(--font-serif);font-size:clamp(2.6rem,5vw,3.6rem);color:var(--accent);margin:.8rem 0 1.4rem;line-height:1}
+.pkg-cur{font-size:.55em;vertical-align:.35em;margin-right:.1em}
+.pkg-list{list-style:none;display:flex;flex-direction:column;gap:.55rem;margin-bottom:2rem}
+.pkg-list li{padding-left:1.5rem;position:relative;color:var(--muted);font-size:.95rem}
+.pkg-list li::before{content:"";position:absolute;left:0;top:.62em;width:1.6rem;height:1px;background:var(--accent)}
+.pkg .btn{margin-top:auto}
+
+/* ---------- BUILDER ---------- */
+.builder{margin-top:4.5rem;background:var(--card);border:1px solid var(--line);padding:clamp(1.8rem,4vw,3rem)}
+.builder-head{text-align:center;margin-bottom:2.2rem}
+.builder-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:clamp(1.8rem,4vw,3rem)}
+.builder-label{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin:1.6rem 0 .8rem}
+.builder-label:first-child{margin-top:0}
+.builder-check{display:block;margin-bottom:.7rem;cursor:pointer}
+.builder-check input{position:absolute;opacity:0;pointer-events:none}
+.builder-box{
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  border:1px solid var(--line-soft);padding:.95rem 1.2rem;transition:border-color .3s,background .3s;
+}
+.builder-box strong{font-family:var(--font-serif);font-size:1.15rem;font-weight:600}
+.builder-box em{font-style:normal;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.builder-check input:checked + .builder-box{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.builder-check input:focus-visible + .builder-box{outline:2px solid var(--accent);outline-offset:2px}
+.builder-services{display:flex;flex-wrap:wrap;gap:.55rem}
+.builder-chip{position:relative;cursor:pointer}
+.builder-chip input{position:absolute;opacity:0;pointer-events:none}
+.builder-chip span{
+  display:inline-block;border:1px solid var(--line-soft);padding:.5rem 1rem;
+  font-size:.76rem;letter-spacing:.06em;transition:all .3s;
+}
+.builder-chip input:checked + span{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.builder-chip input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+#builder-custom, .booking-form input, .booking-form select, .booking-form textarea{
+  width:100%;background:var(--bg);border:1px solid var(--line-soft);color:var(--text);
+  font-family:var(--font-sans);font-size:.92rem;padding:.85rem 1rem;transition:border-color .3s;
+}
+#builder-custom:focus, .booking-form input:focus, .booking-form select:focus, .booking-form textarea:focus{outline:none;border-color:var(--accent)}
+.builder-summary{border:1px solid var(--line-soft);padding:1.6rem;display:flex;flex-direction:column;gap:1rem;align-self:start;position:sticky;top:calc(var(--nav-h) + 1rem);background:var(--bg)}
+.builder-summary-list{display:flex;flex-direction:column;gap:.85rem}
+.builder-summary-list dt{font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--faint)}
+.builder-summary-list dd{font-size:.92rem;color:var(--text);margin-top:.15rem}
+.builder-price{border-top:1px solid var(--line-soft);padding-top:1rem;display:flex;flex-direction:column;gap:.3rem}
+#sum-price-label{font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--faint)}
+#sum-price{font-family:var(--font-serif);font-size:1.35rem;color:var(--accent);letter-spacing:.02em}
+#sum-price.confirmed{font-size:2rem}
+/* ---------- GALLERY ---------- */
+.gal-grid{columns:3;column-gap:1.2rem;margin-top:3rem}
+.gal-item{break-inside:avoid;margin-bottom:1.2rem;overflow:hidden;cursor:zoom-in;position:relative;border:1px solid var(--line-soft)}
+.gal-item::after{content:"View";position:absolute;inset:auto 0 0 0;padding:.8rem;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65));opacity:0;transition:opacity .4s;text-align:center}
+.gal-item:hover::after{opacity:1}
+.gal-item img{width:100%;transition:transform 1s var(--ease)}
+.gal-item:hover img{transform:scale(1.05)}
+.gal-item:nth-child(3n+1) img{aspect-ratio:3/4;object-fit:cover}
+.gal-item:nth-child(3n+2) img{aspect-ratio:4/5;object-fit:cover}
+.gal-item:nth-child(3n) img{aspect-ratio:1/1;object-fit:cover}
+
+/* ---------- LIGHTBOX ---------- */
+.lightbox{
+  position:fixed;inset:0;z-index:120;background:rgba(8,6,4,.94);
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility .4s;
+}
+.lightbox.open{opacity:1;visibility:visible}
+.lb-stage{max-width:88vw;max-height:82vh;display:flex}
+.lb-stage img{max-width:88vw;max-height:82vh;object-fit:contain;transform:scale(.96);transition:transform .45s var(--ease)}
+.lightbox.open .lb-stage img{transform:scale(1)}
+.lb-close,.lb-prev,.lb-next{
+  position:absolute;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;
+  width:48px;height:48px;font-size:1.6rem;cursor:pointer;display:grid;place-items:center;
+  transition:border-color .3s,background .3s;z-index:2;
+}
+.lb-close:hover,.lb-prev:hover,.lb-next:hover{border-color:var(--accent);background:rgba(201,162,75,.12)}
+.lb-close{top:1.2rem;right:1.2rem;font-size:2rem}
+.lb-prev{left:1.2rem;top:50%;transform:translateY(-50%)}
+.lb-next{right:1.2rem;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;bottom:1.4rem;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.7);font-size:.72rem;letter-spacing:.3em}
+
+/* ---------- FILM ---------- */
+.film-frame{position:relative;width:min(1200px,92%);margin-inline:auto;overflow:hidden;box-shadow:var(--shadow)}
+.film-frame>img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 25%}
+.film-overlay{
+  position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;
+  text-align:center;color:#fff;padding:2rem;background:var(--overlay);gap:.4rem;
+}
+.film-overlay .display{font-size:clamp(1.9rem,5vw,3.6rem)}
+.film-sub{max-width:46ch;color:rgba(255,255,255,.85);margin:.6rem 0 1.4rem;font-size:.98rem}
+
+/* ---------- WHY ---------- */
+.why{background:var(--bg-2)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.why-card{background:var(--card);border:1px solid var(--line-soft);padding:2rem 1.8rem;transition:border-color .4s,transform .5s var(--ease)}
+.why-card:hover{border-color:var(--line);transform:translateY(-4px)}
+.why-num{font-size:.66rem;letter-spacing:.3em;color:var(--accent)}
+.why-card h3{font-family:var(--font-serif);font-size:1.4rem;font-weight:600;margin:.7rem 0 .6rem}
+.why-card p{font-size:.9rem;color:var(--muted)}
+
+/* ---------- TESTIMONIAL PLACEHOLDER ---------- */
+.testi{background:var(--bg-3);text-align:center}
+.testi-inner{max-width:640px;margin-inline:auto;display:flex;flex-direction:column;align-items:center;gap:1.2rem}
+.testi-quote-mark{font-family:var(--font-serif);font-size:5rem;line-height:.4;color:var(--accent)}
+
+/* ---------- CONTACT ---------- */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,4rem);margin-top:3rem;align-items:start}
+.contact-brand{font-family:var(--font-serif);font-size:1.9rem;font-weight:600}
+.contact-owner{color:var(--muted);margin:.3rem 0 1.6rem}
+.contact-rows{display:flex;flex-direction:column}
+.contact-row{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line-soft)}
+.contact-key{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--faint)}
+.contact-val{font-family:var(--font-serif);font-size:1.25rem;transition:color .3s}
+.contact-val:hover{color:var(--accent)}
+.contact-ctas{display:flex;gap:.8rem;margin-top:1.8rem;flex-wrap:wrap}
+
+.booking-form{background:var(--card);border:1px solid var(--line-soft);padding:clamp(1.6rem,3.5vw,2.6rem)}
+.form-title{font-family:var(--font-serif);font-size:1.7rem;font-weight:600;margin-bottom:1.4rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-field{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1rem}
+.form-field label{font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--faint)}
+.form-error{display:none;font-size:.72rem;color:#c0392b}
+.form-field.invalid input,.form-field.invalid select{border-color:#c0392b}
+.form-field.invalid .form-error{display:block}
+.booking-form .btn{margin-top:.4rem}
+.form-note{display:none;margin-top:1rem;padding:.9rem 1.1rem;border:1px solid var(--accent);color:var(--accent);font-size:.85rem}
+.form-note.show{display:block}
+
+/* ---------- FOOTER ---------- */
+.footer{background:var(--bg-2);border-top:1px solid var(--line-soft);padding:4rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.5rem}
+.footer-name{font-family:var(--font-serif);font-size:1.5rem;font-weight:600;margin-top:1rem}
+.footer-tag{font-family:var(--font-serif);font-style:italic;color:var(--muted);margin-top:.2rem}
+.footer-services{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-top:1.1rem}
+.footer-head{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--faint);margin-bottom:1.1rem}
+.footer-nav,.footer-contact{display:flex;flex-direction:column;gap:.55rem}
+.footer-nav a,.footer-contact a{color:var(--muted);font-size:.92rem;transition:color .3s;width:fit-content}
+.footer-nav a:hover,.footer-contact a:hover{color:var(--accent)}
+.footer-contact a span{color:var(--faint);font-size:.78rem}
+.footer-base{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line-soft);margin-top:3rem;padding-top:1.4rem;font-size:.75rem;color:var(--faint)}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:1024px){
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .gal-grid{columns:2}
+  .builder-grid{grid-template-columns:1fr}
+  .builder-summary{position:static}
+}
+@media(max-width:900px){
+  .nav-links{display:none}
+  .nav-actions .btn{display:none}
+  .burger{display:flex}
+  .intro-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .about-support{right:0;bottom:-8%}
+  .pkg-grid{grid-template-columns:1fr;max-width:520px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  :root{--nav-h:60px}
+  .services-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .gal-grid{columns:1}
+  .form-row{grid-template-columns:1fr}
+  .brand-tag{display:none}
+  .brand-name{font-size:.92rem}
+  .brand-mark{width:32px;height:32px;flex-basis:32px;font-size:1.1rem}
+  .hero-cta .btn{width:100%;max-width:320px}
+  .hero-content{padding-top:calc(var(--nav-h) + 1.2rem)}
+  .film-frame>img{aspect-ratio:4/5}
+  .lb-prev{left:.4rem}.lb-next{right:.4rem}
+  .lb-close{top:.8rem;right:.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .contact-ctas .btn{flex:1}
+}
+
+/* ---------- REDUCED MOTION ---------- */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+
+/* ============================================================
+   PREMIUM LAYER — cinematic luxury upgrade (overrides above)
+   ============================================================ */
+:root{
+  --accent-grad:linear-gradient(135deg,color-mix(in srgb,var(--accent) 62%,#fff) 0%,var(--accent) 45%,color-mix(in srgb,var(--accent) 72%,#000) 100%);
+  --gold-light:#ecc972;
+}
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:140;opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+img{background:var(--bg-3)}
+.progress{position:fixed;top:0;left:0;width:100%;height:2px;background:var(--accent-grad);transform:scaleX(0);transform-origin:left;z-index:130}
+
+/* ---------- NAV (legible over hero, no collisions) ---------- */
+.nav-inner{width:min(1360px,94%)}
+.nav-links{gap:1.6rem}
+.nav .btn-sm{white-space:nowrap}
+.nav:not(.scrolled)::before{content:"";position:absolute;inset:0 0 -44px;background:linear-gradient(rgba(0,0,0,.6),transparent);pointer-events:none;z-index:-1}
+.nav:not(.scrolled) .nav-link{color:rgba(255,255,255,.92)}
+.nav:not(.scrolled) .nav-link.is-active{color:var(--gold-light)}
+.nav:not(.scrolled) .nav-link::after{background:var(--gold-light)}
+.nav:not(.scrolled) .brand-name{color:#fff}
+.nav:not(.scrolled) .brand-tag{color:rgba(255,255,255,.72)}
+.nav:not(.scrolled) .theme-select{border-color:rgba(255,255,255,.3);background:rgba(0,0,0,.22)}
+.nav:not(.scrolled) .theme-dot{border-color:rgba(255,255,255,.55)}
+.nav:not(.scrolled) .burger{border-color:rgba(255,255,255,.45)}
+.nav:not(.scrolled) .burger span{background:#fff}
+.nav:not(.scrolled) .btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.brand-mark{background:var(--accent-grad);box-shadow:0 6px 18px -6px var(--gold-soft)}
+@media(max-width:1440px){.brand-tag{display:none}}
+
+/* ---------- BUTTONS ---------- */
+.btn-gold{background:var(--accent-grad);color:var(--accent-ink);border-color:transparent;position:relative;overflow:hidden}
+.btn-gold::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .8s var(--ease)}
+.btn-gold:hover::after{left:140%}
+
+/* ---------- GRADIENT TYPE ---------- */
+.display em{background:var(--accent-grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+.pkg-price{background:var(--accent-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.why-num,.service-index{font-family:var(--font-serif);font-size:1rem;letter-spacing:.2em}
+
+/* ---------- HERO ---------- */
+.hero-bg{will-change:transform}
+.hero-bg img{object-position:center 35%}
+.hero-overlay{background:
+  radial-gradient(ellipse at 50% 45%,rgba(0,0,0,.1),rgba(0,0,0,.6) 100%),
+  linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,.15) 38%,rgba(0,0,0,.88))}
+.hero-content{max-width:1100px;padding-bottom:7rem}
+.hero-title{font-weight:400;font-size:clamp(2.9rem,8.6vw,6.6rem);letter-spacing:.015em;line-height:1}
+.hero-title span:nth-child(2){
+  font-style:italic;text-shadow:none;
+  background:linear-gradient(135deg,#fff3c9,#e6c36a 50%,#b8902f);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 6px 26px rgba(0,0,0,.45));
+}
+.hero-eyebrow{color:var(--gold-light)}
+.hero-eyebrow::before,.hero-eyebrow::after{background:var(--gold-light)}
+.hero-quote{font-size:clamp(1.15rem,2.8vw,1.7rem)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;background:linear-gradient(transparent,var(--bg));z-index:1;pointer-events:none;opacity:.0}
+
+/* ---------- MARQUEE ---------- */
+.marquee{background:var(--bg);border-block:1px solid var(--line-soft);overflow:hidden;padding:1.15rem 0;white-space:nowrap}
+.marquee-track{display:inline-flex;align-items:center;animation:marq 44s linear infinite;will-change:transform}
+.marquee-track span{font-family:var(--font-serif);font-style:italic;font-size:clamp(1.2rem,2vw,1.6rem);padding:0 1.6rem;color:var(--muted)}
+.marquee-track i{font-style:normal;font-size:.8rem;color:var(--accent)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ---------- IMAGE FRAMES ---------- */
+.intro-media,.about-media{isolation:isolate}
+.intro-media::before,.about-media::before{content:"";position:absolute;top:-16px;left:16px;right:-16px;bottom:16px;border:1px solid var(--line);z-index:-1;transition:transform .8s var(--ease)}
+.intro-media:hover::before,.about-media:hover::before{transform:translate(-6px,6px)}
+.intro-media img,.about-main{box-shadow:var(--shadow)}
+.intro-caption{background:var(--accent-grad)}
+
+/* ---------- SERVICES (image-first cards) ---------- */
+.services-grid{grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.service-card{position:relative;background:#0b0b0c;border:1px solid var(--line-soft)}
+.service-media{aspect-ratio:3/4;position:relative}
+.service-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.82));transition:opacity .5s}
+.service-body{position:absolute;inset:auto 0 0 0;padding:1.3rem 1.3rem 1.2rem;color:#fff;z-index:2;flex:none}
+.service-index{color:var(--gold-light)}
+.service-body h3{font-size:1.5rem;font-weight:500;line-height:1.15}
+.service-cta{color:var(--gold-light);border-top-color:rgba(255,255,255,.25);padding-top:.7rem;margin-top:.5rem}
+.service-card--cta{background:var(--accent-grad);color:var(--accent-ink);border:none;display:flex}
+.service-card--cta .cta-inner{margin:auto;padding:2rem 1.5rem;text-align:center;display:flex;flex-direction:column;gap:1rem;align-items:center}
+.service-card--cta h3{font-family:var(--font-serif);font-size:1.8rem;line-height:1.1;font-weight:500}
+.service-card--cta p{font-size:.9rem;opacity:.85}
+.service-card--cta .btn{background:var(--accent-ink);color:var(--text);border:none}
+[data-theme="white"] .service-card--cta .btn,[data-theme="yellow"] .service-card--cta .btn{color:var(--accent)}
+
+/* ---------- PACKAGES ---------- */
+.pkg--royal{box-shadow:0 0 0 1px var(--accent),0 50px 90px -40px color-mix(in srgb,var(--accent) 55%,transparent)}
+.pkg-ribbon{background:var(--accent-grad)}
+.pkg-name{font-weight:500}
+
+/* ---------- GALLERY ---------- */
+.gal-grid{column-gap:1rem}
+.gal-item{margin-bottom:1rem;border:none}
+.gal-item::after{content:"View photograph";background:linear-gradient(transparent,rgba(0,0,0,.75));padding:1.4rem .8rem .9rem}
+.gal-item img{filter:saturate(.95) contrast(1.02)}
+.gal-item:hover img{filter:saturate(1.1) contrast(1.05)}
+
+/* ---------- FILM ---------- */
+.film-frame{border:1px solid var(--line)}
+.film-overlay{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.35) 50%,rgba(0,0,0,.8))}
+.film-overlay .eyebrow.light{color:var(--gold-light)}
+.film-overlay .eyebrow::before{background:var(--gold-light)}
+
+/* ---------- WHY ---------- */
+.why-card{position:relative;overflow:hidden}
+.why-card::before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--accent-grad);transition:width .7s var(--ease)}
+.why-card:hover::before{width:100%}
+
+/* ---------- PROCESS ---------- */
+.process{background:var(--bg)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:3.5rem}
+.step{position:relative;text-align:center;padding:.4rem 1.6rem}
+.step+.step::before{content:"";position:absolute;left:0;top:.6rem;bottom:.6rem;width:1px;background:var(--line-soft)}
+.step-num{font-family:var(--font-serif);font-size:4rem;line-height:1;font-weight:400;background:var(--accent-grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:block}
+.step h3{font-family:var(--font-serif);font-size:1.5rem;font-weight:600;margin:.6rem 0 .5rem}
+.step p{font-size:.92rem;color:var(--muted);max-width:30ch;margin-inline:auto}
+
+/* ---------- TESTI / CTA BAND ---------- */
+.testi{background:linear-gradient(160deg,var(--bg-3),var(--bg-2))}
+
+/* ---------- FLOATING DOCK ---------- */
+.dock{position:fixed;right:1rem;bottom:1rem;z-index:80;display:flex;flex-direction:column;gap:.65rem}
+.dock a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.55);transition:transform .35s var(--ease)}
+.dock a:hover{transform:scale(1.08)}
+.dock svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dock-wa{background:#1fa855;color:#fff}
+.dock-call{background:var(--accent-grad);color:var(--accent-ink)}
+.footer{padding-bottom:5.5rem}
+
+/* ---------- RESPONSIVE (premium layer) ---------- */
+@media(max-width:1100px){
+  .services-grid{grid-template-columns:repeat(3,1fr)}
+  .process-grid{grid-template-columns:repeat(2,1fr);row-gap:2.5rem}
+  .step:nth-child(3)::before{display:none}
+}
+@media(max-width:900px){
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .nav-actions .theme-select{display:none}
+}
+@media(max-width:560px){
+  .services-grid{grid-template-columns:1fr}
+  .service-media{aspect-ratio:4/5}
+  .process-grid{grid-template-columns:1fr}
+  .step+.step::before{display:none}
+  .hero-title{font-size:clamp(2.8rem,14vw,4rem)}
+  .hero-eyebrow{letter-spacing:.24em;font-size:.64rem}
+  .hero-eyebrow::before,.hero-eyebrow::after{width:1.1rem;margin:0 .5rem}
+}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+
+/* ---------- FIXES ---------- */
+.pkg-ribbon--alt{background:var(--card);color:var(--accent);border:1px solid var(--line);border-top:none}
+.pkg-list li{padding-left:2.3rem}
+
+/* ---------- CONFIG-DRIVEN SECTIONS ---------- */
+[hidden]{display:none!important}
+.reviews{background:var(--bg-2)}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;margin-top:3rem}
+.review{background:var(--card);border:1px solid var(--line-soft);padding:2rem 1.8rem;position:relative}
+.review::before{content:"\201C";position:absolute;top:.4rem;left:1.2rem;font-family:var(--font-serif);font-size:4rem;line-height:1;color:var(--accent);opacity:.5}
+.review p{font-family:var(--font-serif);font-size:1.2rem;font-style:italic;line-height:1.5;margin-top:1.6rem}
+.review cite{display:block;margin-top:1.2rem;font-style:normal;font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--accent)}
+.vmodal{position:fixed;inset:0;z-index:125;background:rgba(6,5,4,.95);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.vmodal.open{opacity:1;visibility:visible}
+.vmodal-box{width:min(1100px,92vw);aspect-ratio:16/9;background:#000}
+.vmodal-box iframe{width:100%;height:100%;border:0}
+.vmodal-close{position:absolute;top:1.2rem;right:1.2rem;width:48px;height:48px;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;font-size:2rem;cursor:pointer}
+.film-overlay .btn+.btn{margin-top:.6rem}
+.footer-social{display:flex;gap:1rem;margin-top:1.2rem;flex-wrap:wrap}
+.footer-social a{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);border-bottom:1px solid var(--line)}
+
+/* ---------- SERVICE GROUPS (no prices) ---------- */
+.svc-more{margin-top:4.5rem}
+.svc-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;margin-top:1.6rem}
+.svc-group{background:var(--card);border:1px solid var(--line-soft);padding:1.8rem 1.6rem;transition:border-color .4s}
+.svc-group:hover{border-color:var(--line)}
+.svc-group h3{font-family:var(--font-serif);font-size:1.55rem;font-weight:600;margin-bottom:1rem;padding-bottom:.8rem;border-bottom:1px solid var(--line)}
+.svc-group ul{list-style:none}
+.svc-group li a{display:flex;justify-content:space-between;align-items:center;gap:.8rem;padding:.62rem 0;border-bottom:1px solid var(--line-soft);font-size:.92rem;color:var(--muted);transition:color .3s,padding .3s}
+.svc-group li:last-child a{border-bottom:none}
+.svc-group li a::after{content:"\2192";color:var(--accent);opacity:0;transform:translateX(-6px);transition:opacity .3s,transform .3s}
+.svc-group li a:hover{color:var(--accent);padding-left:.4rem}
+.svc-group li a:hover::after{opacity:1;transform:none}
+
+
+/* ---------- CINEMATIC DETAILS ---------- */
+.cine{background:var(--bg)}
+.cine-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,5vw,4.5rem);margin-top:3.5rem;align-items:start}
+.cine-visual{position:sticky;top:calc(var(--nav-h) + 1.5rem);background:#000;box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line)}
+.cine-visual img{width:100%;aspect-ratio:3/4;object-fit:cover;opacity:.9}
+.cine-visual::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55));pointer-events:none}
+.cine-bar{position:absolute;left:0;right:0;z-index:2;display:flex;justify-content:space-between;padding:.9rem 1.1rem;background:#000;color:#f2eee6;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase}
+.cine-bar--top{top:0}.cine-bar--bottom{bottom:0}
+.cine-bar .rec{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e23b3b;margin-right:.4rem;animation:blink 1.4s steps(2,jump-none) infinite}
+@keyframes blink{50%{opacity:.15}}
+#cine-tc{font-variant-numeric:tabular-nums;color:var(--gold-light)}
+.cine-list{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
+.cine-item{background:var(--card);padding:1.5rem 1.4rem;transition:background .4s}
+.cine-item:hover{background:var(--bg-3)}
+.cine-item .n{font-family:var(--font-serif);font-size:1rem;letter-spacing:.2em;color:var(--accent)}
+.cine-item h3{font-family:var(--font-serif);font-size:1.35rem;font-weight:600;line-height:1.15;margin:.4rem 0}
+.cine-item p{font-size:.88rem;color:var(--muted)}
+.cine-deliver-label{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--faint);margin:2rem 0 .8rem}
+.cine-deliver{display:flex;flex-wrap:wrap;gap:.5rem}
+.cine-deliver span{border:1px solid var(--line);padding:.5rem 1.1rem;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.cine-cta{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
+@media(max-width:900px){.cine-grid{grid-template-columns:1fr}.cine-visual{position:relative;top:0;max-width:420px;margin-inline:auto}.cine-list{grid-template-columns:1fr}}
+
+/* ---------- 3 PACKAGES + NAV BREAKPOINT FIX ---------- */
+.pkg-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1240px}
+.pkg-price--custom{font-size:clamp(1.9rem,3vw,2.5rem);line-height:1.15;padding:.55rem 0}
+.pkg--cine{border-color:var(--line)}
+.pkg-grid .pkg{padding:clamp(1.8rem,2.6vw,2.4rem)}
+.pkg-grid .pkg-name{font-size:clamp(1.45rem,2vw,1.85rem);line-height:1.15;white-space:nowrap}
+@media(max-width:1100px){
+  .pkg-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px;gap:1rem}
+  .pkg-grid .pkg:first-child{grid-column:1/-1}
+}
+@media(max-width:560px){.dock{right:.6rem;bottom:.6rem;gap:.5rem}.dock a{width:44px;height:44px}.dock svg{width:20px;height:20px}}
+@media(max-width:700px){
+  .pkg-grid{gap:.7rem}
+  .pkg-grid .pkg{padding:1.2rem .95rem}
+  .pkg-grid .pkg:first-child{padding:1.6rem 1.3rem}
+  .pkg-grid .pkg-ribbon{position:static;align-self:flex-start;margin:0 0 .8rem;font-size:.5rem;letter-spacing:.2em;padding:.4rem .6rem}
+  .pkg-grid .pkg-ribbon--alt{border:1px solid var(--line)}
+  .pkg-grid .pkg-kicker{font-size:.55rem;letter-spacing:.2em}
+  .pkg-grid .pkg-name{font-size:1.12rem;white-space:normal}
+  .pkg-grid .pkg:first-child .pkg-name{font-size:1.5rem}
+  .pkg-grid .pkg-price{font-size:1.7rem;margin:.5rem 0 .9rem}
+  .pkg-grid .pkg:first-child .pkg-price{font-size:2.4rem}
+  .pkg-grid .pkg-price--custom{font-size:1.25rem;padding:.3rem 0}
+  .pkg-grid .pkg-list{gap:.4rem;margin-bottom:1.2rem}
+  .pkg-grid .pkg-list li{font-size:.78rem;padding-left:1.2rem;line-height:1.35}
+  .pkg-grid .pkg:first-child .pkg-list li{font-size:.92rem;padding-left:2rem}
+  .pkg-grid .pkg-list li::before{width:.8rem}
+  .pkg-grid .pkg:first-child .pkg-list li::before{width:1.4rem}
+  .pkg-grid .pkg .btn{padding:.8rem .4rem;font-size:.62rem;letter-spacing:.12em}
+}
+@media(max-width:1180px){
+  .nav-links{display:none}
+  .nav-actions .btn{display:none}
+  .burger{display:flex}
+}
+</style>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#home" aria-label="Royal Wedding Studio — Home">
+      <span class="brand-mark">R</span>
+      <span class="brand-text">
+        <span class="brand-name">Royal Wedding Studio</span>
+        <span class="brand-tag">Capturing Love. Preserving Memories.</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home" class="nav-link is-active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#services" class="nav-link" data-section="services">Services</a>
+      <a href="#packages" class="nav-link" data-section="packages">Packages</a>
+      <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="theme-select" role="group" aria-label="Choose theme">
+        <button class="theme-dot" data-theme-choice="red"    aria-label="Royal Red theme"   style="--dot:#8e1b22"></button>
+        <button class="theme-dot" data-theme-choice="white"  aria-label="Pure White theme"  style="--dot:#f4efe6"></button>
+        <button class="theme-dot is-active" data-theme-choice="black"  aria-label="Royal Black theme" style="--dot:#141414"></button>
+        <button class="theme-dot" data-theme-choice="yellow" aria-label="Luxury Yellow theme" style="--dot:#d9a521"></button>
+      </div>
+      <a class="btn btn-ghost btn-sm" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20photography%20and%20videography." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-gold btn-sm" href="#contact">Book Now</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <div class="mmenu-head">
+    <span class="brand-mark">R</span>
+    <button class="mmenu-close" id="mmenu-close" aria-label="Close menu">&times;</button>
+  </div>
+  <nav class="mmenu-links" aria-label="Mobile">
+    <a href="#home"     class="mmenu-link" data-section="home"><em>01</em>Home</a>
+    <a href="#about"    class="mmenu-link" data-section="about"><em>02</em>About</a>
+    <a href="#services" class="mmenu-link" data-section="services"><em>03</em>Services</a>
+    <a href="#packages" class="mmenu-link" data-section="packages"><em>04</em>Packages</a>
+    <a href="#gallery"  class="mmenu-link" data-section="gallery"><em>05</em>Gallery</a>
+    <a href="#contact"  class="mmenu-link" data-section="contact"><em>06</em>Contact</a>
+  </nav>
+  <div class="mmenu-foot">
+    <p class="mmenu-label">Theme</p>
+    <div class="theme-select theme-select--menu" role="group" aria-label="Choose theme">
+      <button class="theme-dot" data-theme-choice="red"    aria-label="Royal Red theme"   style="--dot:#8e1b22"></button>
+      <button class="theme-dot" data-theme-choice="white"  aria-label="Pure White theme"  style="--dot:#f4efe6"></button>
+      <button class="theme-dot" data-theme-choice="black"  aria-label="Royal Black theme" style="--dot:#141414"></button>
+      <button class="theme-dot" data-theme-choice="yellow" aria-label="Luxury Yellow theme" style="--dot:#d9a521"></button>
+    </div>
+    <a class="btn btn-gold btn-block" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20photography%20and%20videography." target="_blank" rel="noopener" id="mmenu-wa">WhatsApp Enquiry</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1756190564669-215843660e93?auto=format&fit=crop&w=1800&q=72" alt="Bride and groom in traditional Indian attire walking hand in hand" fetchpriority="high">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow reveal">Luxury Wedding Photography</p>
+    <h1 class="hero-title">
+      <span class="reveal d1">Royal Wedding</span>
+      <span class="reveal d2">Studio</span>
+    </h1>
+    <p class="hero-quote reveal d3">&ldquo;Capturing Love. Preserving Memories.&rdquo;</p>
+    <p class="hero-lines reveal d4">Photography &middot; Cinematography<br>Drone &middot; Wedding Films</p>
+    <div class="hero-cta reveal d5">
+      <a class="btn btn-gold" href="#contact">Book Your Wedding</a>
+      <a class="btn btn-ghost" href="#gallery">Explore Our Work</a>
+    </div>
+  </div>
+  <a class="hero-scroll" href="#intro" aria-label="Scroll down">
+    <span class="hero-scroll-line"></span><span>Scroll</span>
+  </a>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Cinematic Videography</span><i>&#10022;</i><span>Candid Photography</span><i>&#10022;</i><span>Traditional Photography</span><i>&#10022;</i><span>Traditional Videography</span><i>&#10022;</i><span>Drone Coverage</span><i>&#10022;</i><span>Video Teaser</span><i>&#10022;</i><span>Reels</span><i>&#10022;</i><span>Premium Albums</span><i>&#10022;</i><span>Wedding Films</span><i>&#10022;</i><span>Cinematic Videography</span><i>&#10022;</i><span>Candid Photography</span><i>&#10022;</i><span>Traditional Photography</span><i>&#10022;</i><span>Traditional Videography</span><i>&#10022;</i><span>Drone Coverage</span><i>&#10022;</i><span>Video Teaser</span><i>&#10022;</i><span>Reels</span><i>&#10022;</i><span>Premium Albums</span><i>&#10022;</i><span>Wedding Films</span><i>&#10022;</i></div></div>
+
+<!-- ============ EDITORIAL INTRO ============ -->
+<section class="intro section" id="intro">
+  <div class="container intro-grid">
+    <div class="intro-copy">
+      <p class="eyebrow reveal">The Royal Wedding Studio Journal</p>
+      <h2 class="display reveal d1">Every wedding has a story.<br><em>We capture yours.</em></h2>
+      <p class="lead reveal d2">From the first glance to the final farewell, we frame the moments that
+      become heirlooms — photographed and filmed with the patience, care and artistry your day deserves.</p>
+      <a class="text-link reveal d3" href="#about">Discover our story</a>
+    </div>
+    <div class="intro-media reveal d2">
+      <img src="https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=1000&q=72" alt="Couple in traditional Indian wedding attire by a river" loading="lazy" decoding="async">
+      <span class="intro-caption">The Art of the Wedding Day</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about section" id="about">
+  <div class="container">
+    <p class="eyebrow center reveal">About the Studio</p>
+    <h2 class="display center reveal d1">Your story.<br><em>Our lens.</em></h2>
+    <div class="about-grid">
+      <div class="about-media reveal">
+        <img class="about-main" src="https://images.unsplash.com/photo-1587271636175-90d58cdad458?auto=format&fit=crop&w=1000&q=72" alt="Couple seated under a floral canopy during an Indian wedding ceremony" loading="lazy" decoding="async">
+        <img class="about-support" src="https://images.unsplash.com/photo-1682092632793-c7d75b23718e?auto=format&fit=crop&w=700&q=72" alt="Bride and groom hands with mehndi" loading="lazy" decoding="async">
+        <span class="about-caption">Royal Wedding Studio &mdash; Est. by Ankit Kumar</span>
+      </div>
+      <div class="about-copy reveal d2">
+        <p class="lead">Royal Wedding Studio is dedicated to capturing meaningful wedding moments
+        through professional photography, cinematography and creative wedding services.</p>
+        <p>We approach every celebration as a once-in-a-lifetime story — the rituals, the glances,
+        the laughter of families coming together. Our team works quietly and attentively through
+        the day, so that when you look back, you don't just remember how it looked. You feel how
+        it felt.</p>
+        <p>From traditional ceremonies to cinematic wedding films and drone coverage, every
+        frame is crafted with the same devotion — <em>your memories, preserved beautifully.</em></p>
+        <a class="btn btn-outline" href="#contact">Meet Us on Your Big Day</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services section" id="services">
+  <div class="container">
+    <p class="eyebrow center reveal">What We Create</p>
+    <h2 class="display center reveal d1">Services crafted<br><em>for your celebration</em></h2>
+    <p class="section-sub center reveal d2">Every service is tailored to your wedding. Enquire for pricing and custom combinations.</p>
+    <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-media"><img src="https://images.unsplash.com/photo-1756190564669-215843660e93?auto=format&fit=crop&w=720&q=72" alt="Cinematic Videography — Royal Wedding Studio" loading="lazy" decoding="async"></div>
+          <div class="service-body">
+            <span class="service-index">01</span>
+            <h3>Cinematic Videography</h3>
+            <a class="service-cta" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Cinematic%20Videography." target="_blank" rel="noopener">Enquire Now</a>
+          </div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-media"><img src="https://images.unsplash.com/photo-1722952934661-dde241aeb591?auto=format&fit=crop&w=720&q=72" alt="Candid Photography — Royal Wedding Studio" loading="lazy" decoding="async"></div>
+          <div class="service-body">
+            <span class="service-index">02</span>
+            <h3>Candid Photography</h3>
+            <a class="service-cta" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Candid%20Photography." target="_blank" rel="noopener">Enquire Now</a>
+          </div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-media"><img src="https://images.unsplash.com/photo-1587271636175-90d58cdad458?auto=format&fit=crop&w=720&q=72" alt="Traditional Photography — Royal Wedding Studio" loading="lazy" decoding="async"></div>
+          <div class="service-body">
+            <span class="service-index">03</span>
+            <h3>Traditional Photography</h3>
+            <a class="service-cta" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Traditional%20Photography." target="_blank" rel="noopener">Enquire Now</a>
+          </div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-media"><img src="https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?auto=format&fit=crop&w=720&q=72" alt="Traditional Videography — Royal Wedding Studio" loading="lazy" decoding="async"></div>
+          <div class="service-body">
+            <span class="service-index">04</span>
+            <h3>Traditional Videography</h3>
+            <a class="service-cta" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Traditional%20Videography." target="_blank" rel="noopener">Enquire Now</a>
+          </div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-media"><img src="https://images.unsplash.com/photo-1735052712464-9d24b69be5f5?auto=format&fit=crop&w=720&q=72" alt="Drone Coverage — Royal Wedding Studio" loading="lazy" decoding="async"></div>
+          <div class="service-body">
+            <span class="service-index">05</span>
+            <h3>Drone Coverage</h3>
+            <a class="service-cta" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Drone%20Coverage." target="_blank" rel="noopener">Enquire Now</a>
+          </div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-media"><img src="https://images.unsplash.com/photo-1722953544597-57a8ba8eed44?auto=format&fit=crop&w=720&q=72" alt="Wedding Films — Royal Wedding Studio" loading="lazy" decoding="async"></div>
+          <div class="service-body">
+            <span class="service-index">06</span>
+            <h3>Wedding Films</h3>
+            <a class="service-cta" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Wedding%20Films." target="_blank" rel="noopener">Enquire Now</a>
+          </div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-media"><img src="https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?auto=format&fit=crop&w=720&q=72" alt="Premium Albums — Royal Wedding Studio" loading="lazy" decoding="async"></div>
+          <div class="service-body">
+            <span class="service-index">07</span>
+            <h3>Premium Albums</h3>
+            <a class="service-cta" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Premium%20Albums." target="_blank" rel="noopener">Enquire Now</a>
+          </div>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-media"><img src="https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=720&q=72" alt="Pre-Wedding Shoot — Royal Wedding Studio" loading="lazy" decoding="async"></div>
+          <div class="service-body">
+            <span class="service-index">08</span>
+            <h3>Pre-Wedding Shoot</h3>
+            <a class="service-cta" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Pre-Wedding%20Shoot." target="_blank" rel="noopener">Enquire Now</a>
+          </div>
+        </article>
+    </div>
+<div class="svc-more reveal">
+      <p class="eyebrow center">Everything We Offer</p>
+      <div class="svc-groups">
+        <div class="svc-group"><h3>Photography</h3><ul>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Traditional%20Photography." target="_blank" rel="noopener">Traditional Photography</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Candid%20Photography." target="_blank" rel="noopener">Candid Photography</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Pre-Wedding%20Shoot." target="_blank" rel="noopener">Pre-Wedding Shoot</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Engagement%20Coverage." target="_blank" rel="noopener">Engagement Coverage</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Haldi%20and%20Mehndi%20Coverage." target="_blank" rel="noopener">Haldi and Mehndi Coverage</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Sangeet%20Coverage." target="_blank" rel="noopener">Sangeet Coverage</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Reception%20Coverage." target="_blank" rel="noopener">Reception Coverage</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Bride%20Coverage." target="_blank" rel="noopener">Bride Coverage</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Groom%20Coverage." target="_blank" rel="noopener">Groom Coverage</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Photo%20Retouching." target="_blank" rel="noopener">Photo Retouching</a></li>
+        </ul></div>
+        <div class="svc-group"><h3>Videography</h3><ul>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Cinematic%20Videography." target="_blank" rel="noopener">Cinematic Videography</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Traditional%20Videography." target="_blank" rel="noopener">Traditional Videography</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Drone%20Coverage." target="_blank" rel="noopener">Drone Coverage</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Crane%20and%20Jimmy%20Jib%20Coverage." target="_blank" rel="noopener">Crane and Jimmy Jib Coverage</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Live%20TV." target="_blank" rel="noopener">Live TV</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20LED%20Wall." target="_blank" rel="noopener">LED Wall</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Save%20the%20Date%20Video." target="_blank" rel="noopener">Save the Date Video</a></li>
+        </ul></div>
+        <div class="svc-group"><h3>Edit and Delivery</h3><ul>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Wedding%20Films." target="_blank" rel="noopener">Wedding Films</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Wedding%20Highlights." target="_blank" rel="noopener">Wedding Highlights</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Video%20Teaser." target="_blank" rel="noopener">Video Teaser</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Video%20Mixing." target="_blank" rel="noopener">Video Mixing</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Video%20Editing." target="_blank" rel="noopener">Video Editing</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Reels." target="_blank" rel="noopener">Reels</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Pendrive." target="_blank" rel="noopener">Pendrive</a></li>
+        </ul></div>
+        <div class="svc-group"><h3>Albums and Add-ons</h3><ul>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Premium%20Albums." target="_blank" rel="noopener">Premium Albums</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Mini%20Album." target="_blank" rel="noopener">Mini Album</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Photo%20Frames." target="_blank" rel="noopener">Photo Frames</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Canvas%20Prints." target="_blank" rel="noopener">Canvas Prints</a></li>
+          <li><a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20Pota%20Light." target="_blank" rel="noopener">Pota Light</a></li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="fineprint center reveal">Individual services are quoted per wedding. <a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20a%20custom%20quote%20for%20individual%20services." target="_blank" rel="noopener">Contact for custom quote &rarr;</a></p>
+  </div>
+</section>
+
+<!-- ============ PACKAGES ============ -->
+<section class="packages section" id="packages">
+  <div class="container">
+    <p class="eyebrow center reveal">Traditional Wedding Packages</p>
+    <h2 class="display center reveal d1">Two signature collections,<br><em>one unforgettable day</em></h2>
+
+    <div class="pkg-grid">
+      <article class="pkg pkg--royal reveal">
+        <div class="pkg-ribbon">With Drone</div>
+        <p class="pkg-kicker">Package One</p>
+        <h3 class="pkg-name">Traditional Royal</h3>
+        <p class="pkg-price"><span class="pkg-cur">₹</span>22,000</p>
+        <ul class="pkg-list"><li>Wedding Photography</li>
+<li>Wedding Videography</li>
+<li>Drone Coverage</li>
+<li>20 Sheets Album</li>
+<li>Pendrive</li>
+<li>Wedding Video Highlights</li>
+<li>Video Mixing</li></ul>
+        <a class="btn btn-gold btn-block" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20am%20interested%20in%20the%20TRADITIONAL%20ROYAL%20package%20%28%E2%82%B922%2C000%2C%20with%20drone%29.%20Please%20share%20details." target="_blank" rel="noopener" data-package="Traditional Royal — ₹22,000">Enquire Now</a>
+      </article>
+
+      <article class="pkg pkg--classic reveal d1">
+        <div class="pkg-ribbon pkg-ribbon--alt">Without Drone</div>
+        <p class="pkg-kicker">Package Two</p>
+        <h3 class="pkg-name">Traditional Classic</h3>
+        <p class="pkg-price"><span class="pkg-cur">₹</span>18,000</p>
+        <ul class="pkg-list"><li>Wedding Photography</li>
+<li>Wedding Videography</li>
+<li>20 Sheets Album</li>
+<li>Pendrive</li>
+<li>Wedding Video Highlights</li>
+<li>Video Mixing</li></ul>
+        <a class="btn btn-outline btn-block" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20am%20interested%20in%20the%20TRADITIONAL%20CLASSIC%20package%20%28%E2%82%B918%2C000%2C%20without%20drone%29.%20Please%20share%20details." target="_blank" rel="noopener" data-package="Traditional Classic — ₹18,000">Enquire Now</a>
+      </article>
+
+      <article class="pkg pkg--cine reveal d2">
+        <div class="pkg-ribbon">Cinematic</div>
+        <p class="pkg-kicker">Package Three</p>
+        <h3 class="pkg-name">Cinematic Package</h3>
+        <p class="pkg-price pkg-price--custom">Custom Quote</p>
+        <ul class="pkg-list"><li>Cinematic Videography</li>
+<li>Candid Photography</li>
+<li>Traditional Videography</li>
+<li>Traditional Photography</li>
+<li>Premium Album</li>
+<li>Video Teaser</li>
+<li>Video Mixing</li>
+<li>Reels</li>
+<li>Pendrive</li>
+<li>Drone Coverage</li>
+<li>Wedding Video Highlights</li></ul>
+        <a class="btn btn-gold btn-block" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20am%20interested%20in%20the%20CINEMATIC%20package.%20Please%20share%20details%20and%20a%20custom%20quote." target="_blank" rel="noopener" data-package="Cinematic Package — Custom Quote">Enquire Now</a>
+      </article>
+    </div>
+
+    <!-- ============ SMART ENQUIRY BUILDER ============ -->
+    <div class="builder reveal" id="builder">
+      <div class="builder-head">
+        <p class="eyebrow">Smart Enquiry Builder</p>
+        <h3 class="display-sm">Compose your coverage</h3>
+        <p class="section-sub">Select a package, individual services, or both — then send your selection to us on WhatsApp.</p>
+      </div>
+      <div class="builder-grid">
+        <div class="builder-col">
+          <p class="builder-label">Packages</p>
+          <label class="builder-check">
+            <input type="radio" name="pkg" value="Traditional Royal — ₹22,000 (with drone)">
+            <span class="builder-box"><strong>Traditional Royal</strong><em>₹22,000 &middot; with drone</em></span>
+          </label>
+          <label class="builder-check">
+            <input type="radio" name="pkg" value="Traditional Classic — ₹18,000 (without drone)">
+            <span class="builder-box"><strong>Traditional Classic</strong><em>₹18,000 &middot; without drone</em></span>
+          </label>
+          <label class="builder-check">
+            <input type="radio" name="pkg" value="Cinematic Package — Custom Quote">
+            <span class="builder-box"><strong>Cinematic Package</strong><em>Custom quote</em></span>
+          </label>
+
+          <p class="builder-label">Individual Services</p>
+          <div class="builder-services">
+            <label class="builder-chip"><input type="checkbox" value="Traditional Photography"><span>Traditional Photography</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Candid Photography"><span>Candid Photography</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Pre-Wedding Shoot"><span>Pre-Wedding Shoot</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Engagement Coverage"><span>Engagement Coverage</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Haldi and Mehndi Coverage"><span>Haldi and Mehndi Coverage</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Sangeet Coverage"><span>Sangeet Coverage</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Reception Coverage"><span>Reception Coverage</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Bride Coverage"><span>Bride Coverage</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Groom Coverage"><span>Groom Coverage</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Photo Retouching"><span>Photo Retouching</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Cinematic Videography"><span>Cinematic Videography</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Traditional Videography"><span>Traditional Videography</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Drone Coverage"><span>Drone Coverage</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Crane and Jimmy Jib Coverage"><span>Crane and Jimmy Jib Coverage</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Live TV"><span>Live TV</span></label>
+            <label class="builder-chip"><input type="checkbox" value="LED Wall"><span>LED Wall</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Save the Date Video"><span>Save the Date Video</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Wedding Films"><span>Wedding Films</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Wedding Highlights"><span>Wedding Highlights</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Video Teaser"><span>Video Teaser</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Video Mixing"><span>Video Mixing</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Video Editing"><span>Video Editing</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Reels"><span>Reels</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Pendrive"><span>Pendrive</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Premium Albums"><span>Premium Albums</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Mini Album"><span>Mini Album</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Photo Frames"><span>Photo Frames</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Canvas Prints"><span>Canvas Prints</span></label>
+            <label class="builder-chip"><input type="checkbox" value="Pota Light"><span>Pota Light</span></label>
+          </div>
+
+          <p class="builder-label">Custom Requirements</p>
+          <textarea id="builder-custom" rows="2" placeholder="Tell us anything else — events, dates, special requests…"></textarea>
+        </div>
+
+        <aside class="builder-summary">
+          <p class="builder-label">Your Selection</p>
+          <dl class="builder-summary-list">
+            <dt>Selected Package</dt><dd id="sum-pkg">—</dd>
+            <dt>Selected Services</dt><dd id="sum-svc">—</dd>
+            <dt>Package Details</dt><dd id="sum-det">—</dd>
+            <dt>Custom Requirements</dt><dd id="sum-custom">—</dd>
+          </dl>
+          <div class="builder-price">
+            <span id="sum-price-label">Estimated Price</span>
+            <strong id="sum-price">CUSTOM QUOTE REQUIRED</strong>
+          </div>
+          <a class="btn btn-gold btn-block" id="builder-send" href="#" target="_blank" rel="noopener">Request Custom Quote</a>
+          <p class="fineprint">Selections without a confirmed package are quoted individually.</p>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery section" id="gallery">
+  <div class="container">
+    <p class="eyebrow center reveal">Selected Work</p>
+    <h2 class="display center reveal d1">The wedding gallery</h2>
+    <p class="section-sub center reveal d2">A glimpse of the celebrations we love to frame. Tap any photograph to view it full screen.</p>
+    <div class="gal-grid" id="gal-grid">
+        <figure class="gal-item reveal" data-index="0">
+          <img src="https://images.unsplash.com/photo-1722952934661-dde241aeb591?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1722952934661-dde241aeb591?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 1" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="1">
+          <img src="https://images.unsplash.com/photo-1735052712489-f45220126a0c?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1735052712489-f45220126a0c?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 2" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="2">
+          <img src="https://images.unsplash.com/photo-1682092637891-d9979cc93f6e?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1682092637891-d9979cc93f6e?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 3" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="3">
+          <img src="https://images.unsplash.com/photo-1724762183683-251ce8b09d08?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1724762183683-251ce8b09d08?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 4" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="4">
+          <img src="https://images.unsplash.com/photo-1611106211090-8f3c79eb8552?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1611106211090-8f3c79eb8552?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 5" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="5">
+          <img src="https://images.unsplash.com/photo-1587271339318-2e78fdf79586?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1587271339318-2e78fdf79586?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 6" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="6">
+          <img src="https://images.unsplash.com/photo-1682092597591-81f59c80d9ec?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1682092597591-81f59c80d9ec?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 7" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="7">
+          <img src="https://images.unsplash.com/photo-1722952908609-4b57e23da1ee?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1722952908609-4b57e23da1ee?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 8" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="8">
+          <img src="https://images.unsplash.com/photo-1665960213508-48f07086d49c?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1665960213508-48f07086d49c?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 9" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="9">
+          <img src="https://images.unsplash.com/photo-1783188223242-07c15cabbf18?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1783188223242-07c15cabbf18?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 10" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="10">
+          <img src="https://images.unsplash.com/photo-1772127822562-a898d9f5733c?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1772127822562-a898d9f5733c?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 11" loading="lazy" decoding="async">
+        </figure>
+        <figure class="gal-item reveal" data-index="11">
+          <img src="https://images.unsplash.com/photo-1542042161784-26ab9e041e89?auto=format&fit=crop&w=900&q=72" data-full="https://images.unsplash.com/photo-1542042161784-26ab9e041e89?auto=format&fit=crop&w=1800&q=72" alt="Indian wedding photograph 12" loading="lazy" decoding="async">
+        </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WEDDING FILM ============ -->
+<section class="film section" id="film">
+  <div class="film-frame reveal">
+    <img src="https://images.unsplash.com/photo-1722953544597-57a8ba8eed44?auto=format&fit=crop&w=1800&q=72" alt="Cinematic frame of a bride and groom" loading="lazy" decoding="async">
+    <div class="film-overlay">
+      <p class="eyebrow light">Cinematic Wedding Films</p>
+      <h2 class="display light">The Wedding Film</h2>
+      <p class="film-sub">Your day, directed like cinema — movement, music and emotion woven into a film you will watch forever.</p>
+      <a class="btn btn-gold" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20ask%20about%20wedding%20films." target="_blank" rel="noopener">Ask About Wedding Films</a>
+      <a class="btn btn-ghost" href="#cinematic">See Cinematic Details</a>
+      <button class="btn btn-ghost" id="film-play" type="button" hidden>&#9654;&nbsp; Watch Our Film</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CINEMATIC DETAILS ============ -->
+<section class="cine section" id="cinematic">
+  <div class="container">
+    <p class="eyebrow center reveal">The Cinematic Collection</p>
+    <h2 class="display center reveal d1">Your wedding,<br><em>cut like a movie</em></h2>
+    <p class="section-sub center reveal d2">Every cinematic film is planned, shot and edited as a story &mdash; with a beginning, a build-up and the moments you will want to watch again and again.</p>
+    <div class="cine-grid">
+      <div class="cine-visual reveal" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1756190564669-215843660e93?auto=format&fit=crop&w=1000&q=72" alt="" loading="lazy" decoding="async">
+        <div class="cine-bar cine-bar--top"><span><b class="rec"></b> REC</span><span>Scene 01 &middot; Take 01</span></div>
+        <div class="cine-bar cine-bar--bottom"><span>A Royal Wedding Studio Film</span><span id="cine-tc">00:00:00:00</span></div>
+      </div>
+      <div class="cine-copy">
+        <div class="cine-list">
+        <article class="cine-item reveal"><span class="n">01</span><h3>Cinematic Teaser</h3><p>A short, punchy trailer of your wedding, made to be shared on Instagram and WhatsApp within days.</p></article>
+        <article class="cine-item reveal"><span class="n">02</span><h3>Cinematic Highlights</h3><p>The best moments of your day stitched into one emotional story, with music that fits every scene.</p></article>
+        <article class="cine-item reveal"><span class="n">03</span><h3>Full Cinematic Film</h3><p>Your complete ceremonies in order, edited like a movie so the whole day plays back beautifully.</p></article>
+        <article class="cine-item reveal"><span class="n">04</span><h3>Cinematic Reels</h3><p>Vertical edits cut for Instagram Reels, quick, stylish and ready to post.</p></article>
+        <article class="cine-item reveal"><span class="n">05</span><h3>Drone and Aerial Shots</h3><p>The venue, the baraat and the mandap seen from the sky, adding scale to your story.</p></article>
+        <article class="cine-item reveal"><span class="n">06</span><h3>Slow-Motion Moments</h3><p>Entries, varmala, phere and happy tears, slowed down so you can feel every second again.</p></article>
+        <article class="cine-item reveal"><span class="n">07</span><h3>Candid Storytelling</h3><p>Unscripted glances, laughter and family moments, captured quietly without interrupting the day.</p></article>
+        <article class="cine-item reveal"><span class="n">08</span><h3>Colour Grading</h3><p>A rich, film-like colour finish on every frame, so the whole film feels consistent and premium.</p></article>
+        <article class="cine-item reveal"><span class="n">09</span><h3>Music and Sound Design</h3><p>Songs, ceremony audio and voices balanced through careful video mixing.</p></article>
+        <article class="cine-item reveal"><span class="n">10</span><h3>Pre-Wedding and Save the Date</h3><p>Cinematic films for your pre-wedding shoot and a Save the Date video to invite your guests.</p></article>
+        </div>
+        <p class="cine-deliver-label reveal">What you can receive</p>
+        <div class="cine-deliver reveal"><span>Teaser</span><span>Highlights</span><span>Full Film</span><span>Reels</span><span>Pendrive</span></div>
+        <div class="cine-cta reveal">
+          <a class="btn btn-gold" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20know%20more%20about%20your%20cinematic%20wedding%20films." target="_blank" rel="noopener">Ask About Cinematic Films</a>
+          <a class="btn btn-outline" href="#packages">View Packages</a>
+        </div>
+        <p class="fineprint reveal">Cinematic coverage is planned around your wedding. Message us to choose the films you want.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="why section" id="why">
+  <div class="container">
+    <p class="eyebrow center reveal">Why Choose Us</p>
+    <h2 class="display center reveal d1">Crafted with care,<br><em>delivered with heart</em></h2>
+    <div class="why-grid">
+      
+      <article class="why-card reveal">
+        <span class="why-num">01</span>
+        <h3>Professional Equipment</h3>
+        <p>Carefully chosen professional gear for dependable, high-quality results in every light.</p>
+      </article>
+      <article class="why-card reveal">
+        <span class="why-num">02</span>
+        <h3>Cinematic Storytelling</h3>
+        <p>Your wedding edited as a film — narrative, emotion and rhythm in every frame.</p>
+      </article>
+      <article class="why-card reveal">
+        <span class="why-num">03</span>
+        <h3>Drone Coverage</h3>
+        <p>Sweeping aerial perspectives that show the scale and beauty of your celebration.</p>
+      </article>
+      <article class="why-card reveal">
+        <span class="why-num">04</span>
+        <h3>Premium Editing</h3>
+        <p>Hand-finished photographs and films, colour-graded with an editorial eye.</p>
+      </article>
+      <article class="why-card reveal">
+        <span class="why-num">05</span>
+        <h3>Waterproof Albums</h3>
+        <p>Heirloom albums crafted to protect your memories for generations.</p>
+      </article>
+      <article class="why-card reveal">
+        <span class="why-num">06</span>
+        <h3>Dedicated Wedding Coverage</h3>
+        <p>A team focused on your day alone — present for every moment that matters.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS (shown only when you add reviews in the EDIT ME block) ============ -->
+<section class="reviews section" id="reviews" hidden>
+  <div class="container">
+    <p class="eyebrow center reveal">Kind Words</p>
+    <h2 class="display center reveal d1">Loved by <em>our couples</em></h2>
+    <div class="reviews-grid" id="reviews-grid"></div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIAL PLACEHOLDER ============ -->
+<section class="testi section" id="testimonials">
+  <div class="testi-inner reveal">
+    <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+    <h2 class="display">Your story could be next.</h2>
+    <p class="lead">Couples who trust Royal Wedding Studio with their day become part of our story —
+    and theirs becomes part of ours.</p>
+    <a class="btn btn-gold" href="#contact">Book Your Wedding</a>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process section" id="process">
+  <div class="container">
+    <p class="eyebrow center reveal">How It Works</p>
+    <h2 class="display center reveal d1">From hello<br><em>to your heirloom</em></h2>
+    <div class="process-grid">
+      <div class="step reveal"><span class="step-num">01</span><h3>Enquire</h3><p>Message us on WhatsApp with your date, venue and the coverage you have in mind.</p></div>
+      <div class="step reveal d1"><span class="step-num">02</span><h3>Plan</h3><p>We confirm your package or build a custom one, and plan every ritual together.</p></div>
+      <div class="step reveal d2"><span class="step-num">03</span><h3>Celebrate</h3><p>Our team stays present through your ceremonies, quietly capturing every moment.</p></div>
+      <div class="step reveal d3"><span class="step-num">04</span><h3>Treasure</h3><p>Receive your photographs, highlights film and album &mdash; made to be kept for life.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <p class="eyebrow center reveal">Contact &amp; Booking</p>
+    <h2 class="display center reveal d1">Let&rsquo;s capture<br><em>your big day</em></h2>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3 class="contact-brand">Royal Wedding Studio</h3>
+        <p class="contact-owner">Owner &mdash; Ankit Kumar</p>
+        <div class="contact-rows">
+          <div class="contact-row">
+            <span class="contact-key">Primary Phone</span>
+            <a class="contact-val" href="tel:+919709088302">97090 88302</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-key">Alternative Phone</span>
+            <a class="contact-val" href="tel:+916201896290">62018 96290</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-key">WhatsApp</span>
+            <a class="contact-val" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20photography%20and%20videography." target="_blank" rel="noopener">97090 88302</a>
+          </div>
+        </div>
+        <div class="contact-ctas">
+          <a class="btn btn-outline" href="tel:+919709088302">Call Now</a>
+          <a class="btn btn-ghost-dark" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20photography%20and%20videography." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <p class="fineprint">We reply personally to every enquiry &mdash; usually the same day.</p>
+      </div>
+
+      <form class="booking-form reveal d2" id="booking-form" novalidate>
+        <h3 class="form-title">Book Your Wedding</h3>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="bf-name">Full Name</label>
+            <input type="text" id="bf-name" name="name" autocomplete="name" required>
+            <span class="form-error">Please enter your full name.</span>
+          </div>
+          <div class="form-field">
+            <label for="bf-phone">Phone Number</label>
+            <input type="tel" id="bf-phone" name="phone" autocomplete="tel" inputmode="tel" required>
+            <span class="form-error">Please enter a valid phone number.</span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="bf-date">Wedding Date</label>
+            <input type="date" id="bf-date" name="date" required>
+            <span class="form-error">Please choose your wedding date.</span>
+          </div>
+          <div class="form-field">
+            <label for="bf-location">Wedding Location</label>
+            <input type="text" id="bf-location" name="location" autocomplete="address-level2" required>
+            <span class="form-error">Please enter the wedding location.</span>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="bf-services">Required Services</label>
+          <select id="bf-services" name="services" required>
+            <option value="">Select services…</option>
+            <option>Traditional Royal Package — ₹22,000</option>
+            <option>Traditional Classic Package — ₹18,000</option>
+            <option>Cinematic Package — Custom Quote</option>
+                        <option>Traditional Photography</option>
+            <option>Candid Photography</option>
+            <option>Pre-Wedding Shoot</option>
+            <option>Engagement Coverage</option>
+            <option>Haldi and Mehndi Coverage</option>
+            <option>Sangeet Coverage</option>
+            <option>Reception Coverage</option>
+            <option>Bride Coverage</option>
+            <option>Groom Coverage</option>
+            <option>Photo Retouching</option>
+            <option>Cinematic Videography</option>
+            <option>Traditional Videography</option>
+            <option>Drone Coverage</option>
+            <option>Crane and Jimmy Jib Coverage</option>
+            <option>Live TV</option>
+            <option>LED Wall</option>
+            <option>Save the Date Video</option>
+            <option>Wedding Films</option>
+            <option>Wedding Highlights</option>
+            <option>Video Teaser</option>
+            <option>Video Mixing</option>
+            <option>Video Editing</option>
+            <option>Reels</option>
+            <option>Pendrive</option>
+            <option>Premium Albums</option>
+            <option>Mini Album</option>
+            <option>Photo Frames</option>
+            <option>Canvas Prints</option>
+            <option>Pota Light</option>
+            <option>Other / Custom Combination</option>
+          </select>
+          <span class="form-error">Please select the services you need.</span>
+        </div>
+        <div class="form-field">
+          <label for="bf-package">Selected Package</label>
+          <select id="bf-package" name="package">
+            <option value="">None yet</option>
+            <option>Traditional Royal — ₹22,000</option>
+            <option>Traditional Classic — ₹18,000</option>
+            <option>Cinematic Package — Custom Quote</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="bf-message">Message</label>
+          <textarea id="bf-message" name="message" rows="3" placeholder="Tell us about your celebration…"></textarea>
+        </div>
+        <button class="btn btn-gold btn-block" type="submit">Book Your Wedding</button>
+        <p class="fineprint">Submitting opens WhatsApp with your details &mdash; your enquiry is sent only when you press send in WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <span class="brand-mark">R</span>
+      <p class="footer-name">Royal Wedding Studio</p>
+      <p class="footer-tag">Capturing Love. Preserving Memories.</p>
+      <p class="footer-services">Photography &middot; Cinematography &middot; Drone &middot; Wedding Films</p>
+      <div class="footer-social" id="footer-social"></div>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <p class="footer-head">Explore</p>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#packages">Packages</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="footer-contact">
+      <p class="footer-head">Contact</p>
+      <a href="tel:+919709088302">97090 88302 <span>&mdash; Primary</span></a>
+      <a href="tel:+916201896290">62018 96290 <span>&mdash; Alternative</span></a>
+      <a href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20photography%20and%20videography." target="_blank" rel="noopener">WhatsApp Enquiry</a>
+      <p class="footer-head" style="margin-top:1.2rem">Address</p>
+      <p style="color:var(--muted);font-size:.92rem">Sadpur Purb, Begusarai, Bihar, India</p>
+      <a href="https://www.instagram.com/royal_wedding_studio79/" target="_blank" rel="noopener">Instagram <span>@royal_wedding_studio79</span></a>
+    </div>
+  </div>
+  <div class="container footer-base">
+    <p>&copy; Royal Wedding Studio. All moments reserved.</p>
+    <p>Ankit Kumar &mdash; Owner</p>
+  </div>
+</footer>
+
+<!-- ============ FLOATING DOCK ============ -->
+<div class="dock">
+  <a class="dock-call" href="tel:+919709088302" aria-label="Call Royal Wedding Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+  <a class="dock-wa" href="https://wa.me/919709088302?text=Hello%20Royal%20Wedding%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20photography%20and%20videography." target="_blank" rel="noopener" aria-label="WhatsApp Royal Wedding Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+</div>
+
+<div class="vmodal" id="vmodal" role="dialog" aria-label="Wedding film"><button class="vmodal-close" id="vmodal-close" aria-label="Close video">&times;</button><div class="vmodal-box" id="vmodal-box"></div></div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+  <button class="lb-close" id="lb-close" aria-label="Close">&times;</button>
+  <button class="lb-prev" id="lb-prev" aria-label="Previous photo">&#8249;</button>
+  <figure class="lb-stage"><img id="lb-img" src="" alt=""></figure>
+  <button class="lb-next" id="lb-next" aria-label="Next photo">&#8250;</button>
+  <p class="lb-count" id="lb-count">1 / 12</p>
+</div>
+
+<script>
+/* ============================================================
+   EDIT ME — paste your own details here, save, and refresh.
+   Anything left empty is simply not shown on the site.
+   ============================================================ */
+window.RWS_CONFIG = {
+  heroPhoto: "",     // your best wedding photo (full web link ending .jpg/.png)
+  photos: [],        // your photo links, e.g. ["https://.../1.jpg", "https://.../2.jpg"]
+  videoUrl: "",      // YouTube link of your showreel / wedding film
+  instagram: "https://www.instagram.com/royal_wedding_studio79/",
+  youtube: "",       // e.g. "https://youtube.com/@yourchannel"
+  reviews: []        // e.g. [{ name: "Rahul & Priya", text: "Beautiful photos, very kind team." }]
+};
+
+(function () {
+  "use strict";
+  var C = window.RWS_CONFIG || {};
+  function q(s) { return document.querySelector(s); }
+
+  if (C.heroPhoto) {
+    var hi = q(".hero-bg img"); if (hi) hi.src = C.heroPhoto;
+    var og = q('meta[property="og:image"]'); if (og) og.setAttribute("content", C.heroPhoto);
+  }
+
+  if (C.photos && C.photos.length) {
+    var grid = q("#gal-grid"), figs = grid.querySelectorAll(".gal-item"), tpl = figs[0];
+    for (var i = figs.length; i < C.photos.length; i++) grid.appendChild(tpl.cloneNode(true));
+    grid.querySelectorAll(".gal-item").forEach(function (fig, i) {
+      if (!C.photos[i]) { fig.remove(); return; }
+      var im = fig.querySelector("img");
+      im.src = C.photos[i]; im.removeAttribute("data-full"); im.style.opacity = "";
+      fig.setAttribute("data-index", i);
+      fig.classList.add("in");
+    });
+    var sub = q("#gallery .section-sub");
+    if (sub) sub.textContent = "Real moments from real celebrations. Tap any photograph to view it full screen.";
+    var lc = q("#lb-count"); if (lc) lc.textContent = "1 / " + C.photos.length;
+  }
+
+  if (C.reviews && C.reviews.length) {
+    var sec = q("#reviews"), rg = q("#reviews-grid");
+    C.reviews.forEach(function (r) {
+      var d = document.createElement("blockquote"); d.className = "review reveal";
+      var p = document.createElement("p"); p.textContent = r.text || "";
+      var c = document.createElement("cite"); c.textContent = r.name || "";
+      d.appendChild(p); d.appendChild(c); rg.appendChild(d);
+    });
+    sec.hidden = false;
+  }
+
+  var m = C.videoUrl && String(C.videoUrl).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
+  if (m) {
+    var btn = q("#film-play"), modal = q("#vmodal"), box = q("#vmodal-box");
+    btn.hidden = false;
+    var close = function () { modal.classList.remove("open"); box.innerHTML = ""; document.body.classList.remove("lb-open"); };
+    btn.addEventListener("click", function () {
+      box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + m[1] + '?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Royal Wedding Studio film"></iframe>';
+      modal.classList.add("open"); document.body.classList.add("lb-open");
+    });
+    q("#vmodal-close").addEventListener("click", close);
+    modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  }
+
+  var soc = q("#footer-social");
+  if (soc) {
+    [["Instagram", C.instagram], ["YouTube", C.youtube]].forEach(function (s) {
+      if (!s[1]) return;
+      var a = document.createElement("a"); a.href = s[1]; a.target = "_blank"; a.rel = "noopener"; a.textContent = s[0];
+      soc.appendChild(a);
+    });
+  }
+})();
+
+</script>
+<script>
+/* ============================================================
+   ROYAL WEDDING STUDIO — Interactions
+   Theme engine · Navigation · Lightbox · Builder · Booking
+   ============================================================ */
+(function () {
+  "use strict";
+  var WA_NUMBER = "919709088302";
+
+  /* ---------- THEME ENGINE ---------- */
+  var root = document.documentElement;
+  var THEME_KEY = "rws-theme";
+  var themes = ["red", "white", "black", "yellow"];
+
+  function applyTheme(name, save) {
+    if (themes.indexOf(name) === -1) name = "white"; // first visit opens in Pure White
+    root.setAttribute("data-theme", name);
+    document.querySelectorAll(".theme-dot").forEach(function (d) {
+      d.classList.toggle("is-active", d.getAttribute("data-theme-choice") === name);
+    });
+    if (save) { try { localStorage.setItem(THEME_KEY, name); } catch (e) {} }
+  }
+
+  var saved = null;
+  try { saved = localStorage.getItem(THEME_KEY); } catch (e) {}
+  applyTheme(saved || "black", false); // default = Royal Black on first open
+
+  document.addEventListener("click", function (e) {
+    var dot = e.target.closest(".theme-dot");
+    if (!dot) return;
+    applyTheme(dot.getAttribute("data-theme-choice"), true);
+  });
+
+  /* ---------- NAVBAR SCROLL STATE ---------- */
+  var nav = document.getElementById("nav");
+  function onScroll() { nav.classList.toggle("scrolled", window.scrollY > 40); }
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  /* ---------- MOBILE MENU ---------- */
+  var burger = document.getElementById("burger");
+  var mmenu = document.getElementById("mmenu");
+  function openMenu() {
+    mmenu.classList.add("open");
+    burger.classList.add("open");
+    burger.setAttribute("aria-expanded", "true");
+    mmenu.setAttribute("aria-hidden", "false");
+    document.body.classList.add("menu-open");
+  }
+  function closeMenu() {
+    mmenu.classList.remove("open");
+    burger.classList.remove("open");
+    burger.setAttribute("aria-expanded", "false");
+    mmenu.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("menu-open");
+  }
+  burger.addEventListener("click", function () {
+    mmenu.classList.contains("open") ? closeMenu() : openMenu();
+  });
+  document.getElementById("mmenu-close").addEventListener("click", closeMenu);
+  mmenu.querySelectorAll(".mmenu-link").forEach(function (a) {
+    a.addEventListener("click", closeMenu); // close after selecting an item
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && mmenu.classList.contains("open")) closeMenu();
+  });
+
+  /* ---------- ACTIVE SECTION HIGHLIGHT ---------- */
+  var sectionIds = ["home", "about", "services", "packages", "gallery", "contact"];
+  var navMap = {};
+  document.querySelectorAll("[data-section]").forEach(function (a) {
+    var id = a.getAttribute("data-section");
+    (navMap[id] = navMap[id] || []).push(a);
+  });
+  var spy = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      sectionIds.forEach(function (id) {
+        (navMap[id] || []).forEach(function (a) {
+          a.classList.toggle("is-active", id === en.target.id);
+        });
+      });
+    });
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  sectionIds.forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) spy.observe(el);
+  });
+
+  /* ---------- SCROLL REVEALS ---------- */
+  var revealObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add("in"); revealObs.unobserve(en.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll(".reveal").forEach(function (el) { revealObs.observe(el); });
+
+  /* ---------- LIGHTBOX ---------- */
+  var GALLERY = Array.prototype.map.call(
+    document.querySelectorAll("#gal-grid img"), function (img) { return img.getAttribute("data-full") || img.src; });
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lb-img");
+  var lbCount = document.getElementById("lb-count");
+  var lbIndex = 0;
+
+  function showLb(i) {
+    lbIndex = (i + GALLERY.length) % GALLERY.length;
+    lbImg.src = GALLERY[lbIndex];
+    lbImg.alt = "Royal Wedding Studio wedding photograph " + (lbIndex + 1);
+    lbCount.textContent = (lbIndex + 1) + " / " + GALLERY.length;
+  }
+  function openLb(i) {
+    showLb(i);
+    lb.classList.add("open");
+    lb.setAttribute("aria-hidden", "false");
+    document.body.classList.add("lb-open");
+  }
+  function closeLb() {
+    lb.classList.remove("open");
+    lb.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("lb-open");
+  }
+  document.querySelectorAll(".gal-item").forEach(function (fig) {
+    fig.addEventListener("click", function () {
+      openLb(parseInt(fig.getAttribute("data-index"), 10) || 0);
+    });
+  });
+  document.getElementById("lb-close").addEventListener("click", closeLb);
+  document.getElementById("lb-prev").addEventListener("click", function () { showLb(lbIndex - 1); });
+  document.getElementById("lb-next").addEventListener("click", function () { showLb(lbIndex + 1); });
+  lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener("keydown", function (e) {
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLb();
+    if (e.key === "ArrowLeft") showLb(lbIndex - 1);
+    if (e.key === "ArrowRight") showLb(lbIndex + 1);
+  });
+  /* mobile swipe */
+  var touchX = null;
+  lb.addEventListener("touchstart", function (e) { touchX = e.changedTouches[0].clientX; }, { passive: true });
+  lb.addEventListener("touchend", function (e) {
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if (Math.abs(dx) > 48) showLb(lbIndex + (dx < 0 ? 1 : -1));
+    touchX = null;
+  }, { passive: true });
+
+  /* ---------- SMART ENQUIRY BUILDER ---------- */
+  var builder = document.getElementById("builder");
+  if (builder) {
+    var sumPkg = document.getElementById("sum-pkg");
+    var sumSvc = document.getElementById("sum-svc");
+    var sumDet = document.getElementById("sum-det");
+    var sumCustom = document.getElementById("sum-custom");
+    var sumPrice = document.getElementById("sum-price");
+    var sumPriceLabel = document.getElementById("sum-price-label");
+    var customTa = document.getElementById("builder-custom");
+    var sendBtn = document.getElementById("builder-send");
+
+    function builderState() {
+      var pkg = builder.querySelector('input[name="pkg"]:checked');
+      var svcs = Array.prototype.filter.call(
+        builder.querySelectorAll('.builder-chip input:checked'),
+        function (c) { return true; }).map(function (c) { return c.value; });
+      return {
+        pkg: pkg ? pkg.value : null,
+        svcs: svcs,
+        custom: customTa.value.trim()
+      };
+    }
+
+    function refreshBuilder() {
+      var st = builderState();
+      var pkgName = st.pkg ? st.pkg.split(" — ")[0] : null;
+
+      sumPkg.textContent = st.pkg || "—";
+      sumSvc.textContent = st.svcs.length ? st.svcs.join(", ") : "—";
+      sumDet.textContent = st.pkg
+        ? (st.pkg.indexOf("Cinematic") !== -1
+            ? "Cinematic and Traditional Videography, Candid and Traditional Photography, Album, Video Teaser, Video Mixing, Reels, Pendrive, Drone, Highlights"
+            : st.pkg.indexOf("Royal") !== -1
+            ? "Photography, Videography, Drone, 20-Sheet Album, Pendrive, Highlights, Video Mixing"
+            : "Photography, Videography, 20-Sheet Album, Pendrive, Highlights, Video Mixing")
+        : "—";
+      sumCustom.textContent = st.custom || "—";
+
+      var pm = st.pkg && st.pkg.match(/₹[\d,]+/);
+      if (pm) {
+        sumPriceLabel.textContent = "Confirmed Package Price";
+        sumPrice.textContent = pm[0];
+        sumPrice.classList.add("confirmed");
+      } else {
+        sumPriceLabel.textContent = "Estimated Price";
+        sumPrice.textContent = "CUSTOM QUOTE REQUIRED";
+        sumPrice.classList.remove("confirmed");
+      }
+
+      /* WhatsApp message */
+      var lines = ["Hello Royal Wedding Studio, I would like to request a quote.", ""];
+      if (st.pkg) lines.push("Package: " + st.pkg);
+      if (st.svcs.length) lines.push("Individual Services: " + st.svcs.join(", "));
+      if (st.custom) lines.push("Custom Requirements: " + st.custom);
+      lines.push("", st.pkg
+        ? "Please share availability and booking details."
+        : "This combination requires a custom quote — please share pricing.");
+      sendBtn.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
+      sendBtn.textContent = st.pkg && !st.svcs.length && !st.custom ? "Enquire Now" : "Request Custom Quote";
+    }
+
+    builder.addEventListener("change", refreshBuilder);
+    customTa.addEventListener("input", refreshBuilder);
+    refreshBuilder();
+  }
+
+  /* ---------- BOOKING FORM → WHATSAPP ---------- */
+  var form = document.getElementById("booking-form");
+  if (form) {
+    function fieldWrap(input) { return input.closest(".form-field"); }
+    function validate() {
+      var ok = true;
+      var name = form.querySelector("#bf-name");
+      var phone = form.querySelector("#bf-phone");
+      var date = form.querySelector("#bf-date");
+      var loc = form.querySelector("#bf-location");
+      var svc = form.querySelector("#bf-services");
+
+      var checks = [
+        [name, name.value.trim().length >= 2],
+        [phone, /^[+\d][\d\s-]{8,14}$/.test(phone.value.trim())],
+        [date, !!date.value],
+        [loc, loc.value.trim().length >= 2],
+        [svc, !!svc.value]
+      ];
+      checks.forEach(function (pair) {
+        var valid = pair[1];
+        fieldWrap(pair[0]).classList.toggle("invalid", !valid);
+        if (!valid) ok = false;
+      });
+      return ok;
+    }
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!validate()) {
+        var firstBad = form.querySelector(".form-field.invalid input, .form-field.invalid select");
+        if (firstBad) firstBad.focus();
+        return;
+      }
+      var v = function (sel) { return form.querySelector(sel).value.trim(); };
+      var lines = [
+        "Hello Royal Wedding Studio, I would like to book my wedding.",
+        "",
+        "Name: " + v("#bf-name"),
+        "Phone: " + v("#bf-phone"),
+        "Wedding Date: " + v("#bf-date"),
+        "Wedding Location: " + v("#bf-location"),
+        "Required Services: " + v("#bf-services"),
+        "Selected Package: " + (v("#bf-package") || "None yet")
+      ];
+      if (v("#bf-message")) lines.push("Message: " + v("#bf-message"));
+      var url = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
+      window.open(url, "_blank", "noopener");
+    });
+
+    /* live re-validation */
+    form.addEventListener("input", function (e) {
+      var f = fieldWrap(e.target);
+      if (f && f.classList.contains("invalid")) {
+        e.target.dispatchEvent(new Event("blur"));
+        f.classList.remove("invalid");
+      }
+    });
+  }
+
+  /* ---------- CURRENT YEAR ---------- */
+})();
+
+</script>
+<script>
+
+/* ============================================================
+   PREMIUM LAYER — scroll progress, hero parallax, image fallback
+   ============================================================ */
+(function () {
+  "use strict";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var bar = document.getElementById("progress");
+  var heroBg = document.querySelector(".hero-bg");
+  var ticking = false;
+
+  function frame() {
+    var y = window.scrollY || 0;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    if (bar && h > 0) bar.style.transform = "scaleX(" + Math.min(1, y / h) + ")";
+    if (heroBg && !reduce && y < window.innerHeight * 1.2) {
+      heroBg.style.transform = "translate3d(0," + (y * 0.22).toFixed(1) + "px,0)";
+    }
+    ticking = false;
+  }
+  window.addEventListener("scroll", function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(frame); }
+  }, { passive: true });
+  frame();
+
+  /* if a remote photo ever fails, fade it out instead of showing a broken icon */
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (t && t.tagName === "IMG") { t.style.opacity = "0"; }
+  }, true);
+})();
+
+</script>
+<script>
+(function(){var el=document.getElementById("cine-tc");if(!el)return;var f=0;
+setInterval(function(){f++;var s=Math.floor(f/24),p=function(n){return(n<10?"0":"")+n};
+el.textContent="00:"+p(Math.floor(s/60)%60)+":"+p(s%60)+":"+p(f%24);},42);})();
+</script>
+</body>
+</html>
